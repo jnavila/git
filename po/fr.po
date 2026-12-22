@@ -11058,7 +11058,7 @@ msgid ""
 "abort'.\n"
 msgstr ""
 "La fusion automatique des notes a échoué. Corrigez les conflits dans %s et "
-"validez le résultat avec 'git notes merges --commit', ou abandonnez la "
+"validez le résultat avec 'git notes merge --commit', ou abandonnez la "
 "fusion avec 'git notes merge --abort'.\n"
 
 #, c-format
